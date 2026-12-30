@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "ho.artisan.fs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "EntityHurtMixin",
+    "FireAspectMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
